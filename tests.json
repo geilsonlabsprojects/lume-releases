@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.7.2",
+    "channel": "test",
+    "notes": "Assistente de pesquisa com Chat, Explicar e Resumir. Seleção local de trechos e links para as fontes. Sem geração livre de texto. Perguntas fora dos guias consultam bases online.",
+    "sha256": "74f5c3da3cce7527900333e79f9dfbfdd9108078ca4bd8d1aaacb36a2e889d31",
+    "bytes": 1510201,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.2-teste/android/Lume-0.7.2-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
     "version": "0.7.1",
     "channel": "test",
     "notes": "Busca com OR, sugestões por assunto, comparação de fontes, Wikivoyage e Wikisource. Seleção de bases e filtros de citações revisados.",
