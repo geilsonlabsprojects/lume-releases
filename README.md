@@ -1,15 +1,21 @@
 # Lume para Android
 
-O conhecimento é para todos.
+[Site](https://lume-web-bice.vercel.app/) · [Central de downloads](https://lume-web-bice.vercel.app/download) · [Pré-lançamentos](https://github.com/geilsonlabsprojects/lume-releases/releases)
 
-Ainda não há um APK oficial publicado aqui. Não instale arquivos recebidos por mensagens ou links de terceiros.
+Estes APKs são testes com assinatura de desenvolvimento. Ainda não há versão estável. Prefira o primeiro da lista. Os antigos podem ter falhas já corrigidas. Apenas o aplicativo, as notas e os dados de verificação são distribuídos aqui.
 
-## Como instalar quando houver uma versão
+## Instalação
 
-1. Confira o endereço deste repositório e entre em Releases. Escolha uma versão estável. Versões de teste são identificadas como pré-lançamento.
-2. Leia os requisitos e as notas. O pacote esperado é `br.lume.pesquisa`.
-3. Compare o SHA-256 do arquivo com o valor da versão antes de abrir. No Windows, use `Get-FileHash -Algorithm SHA256 .\Lume.apk`. No Linux, use `sha256sum Lume.apk`. Ajuste o nome ao arquivo baixado.
-4. Confira também a assinatura do editor por um canal independente. O resumo SHA-256 sozinho não identifica o autor.
-5. Só prossiga se os dados conferirem. Siga as confirmações do Android. Mantenha o Play Protect ativado. Se o sistema recusar a atualização, interrompa a instalação.
+1. Use Android 8 ou superior. Escolha o APK e confira o SHA-256 indicado no arquivo ao lado. No Windows use Get-FileHash e no Linux use sha256sum com o nome do arquivo.
+2. Confira o pacote `br.lume.pesquisa` e o certificado de teste por um canal independente. SHA-256 do certificado de teste atual — `b58bca7a6fde38eb0a7512cb61d111113228b9928a2f0e9f672797570fbae83a`.
+3. Mantenha o Play Protect ativo e siga as confirmações do Android. Se houver divergência ou o sistema recusar a instalação, interrompa. Não apague o app para forçar uma instalação. Isso pode apagar os dados locais. A versão estável poderá ter assinatura diferente.
+4. Evite consultas sensíveis. A pesquisa online envia termos aos provedores. Consulte a [privacidade](https://lume-web-bice.vercel.app/privacy).
 
-Não informe chaves, senhas ou dados pessoais em discussões públicas.
+## Arquivo de testes
+
+- [Lume 0.5.1 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5.1-teste/android/Lume-0.5.1-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5.1-teste/android/Lume-0.5.1-teste.apk.sha256) — Chat, Resumir e Explicar mostram “Em breve”. A IA ainda está desativada.
+- [Lume 0.5 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5-teste/android/Lume-0.5-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5-teste/android/Lume-0.5-teste.apk.sha256) — Cálculos locais, atalhos de serviços e widget Android.
+- [Lume 0.4 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.4-teste/android/Lume-0.4-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.4-teste/android/Lume-0.4-teste.apk.sha256) — Busca mista, filtros de domínio e biblioteca de páginas.
+- [Lume 0.3 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.3-teste/android/Lume-0.3-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.3-teste/android/Lume-0.3-teste.apk.sha256) — Busca externa e filtro de fontes oficiais.
+- [Lume 0.2 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.2-teste/android/Lume-0.2-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.2-teste/android/Lume-0.2-teste.apk.sha256) — Pesquisa em várias bases e seleção de trechos no aparelho.
+- [Lume 0.1 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.1-teste/android/Lume-0.1-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.1-teste/android/Lume-0.1-teste.apk.sha256) — Primeiro protótipo Android com guias e referências.

@@ -1,0 +1,56 @@
+[
+  {
+    "version": "0.5.1",
+    "channel": "test",
+    "notes": "Chat, Resumir e Explicar mostram “Em breve”. A IA ainda está desativada.",
+    "sha256": "87f21fc477e3a856f6528c9e95cf8045ca7027cca859d6fc1c9a796468191281",
+    "bytes": 1489464,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5.1-teste/android/Lume-0.5.1-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
+    "version": "0.5",
+    "channel": "test",
+    "notes": "Cálculos locais, atalhos de serviços e widget Android.",
+    "sha256": "e79ba529bb904848b547f9b4dca7a7e7b3c4b4ab7d47487ddac3bdddca35f8fb",
+    "bytes": 1489331,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5-teste/android/Lume-0.5-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
+    "version": "0.4",
+    "channel": "test",
+    "notes": "Busca mista, filtros de domínio e biblioteca de páginas.",
+    "sha256": "bd00552355b2a8c722f117c9cb19689583d059801b4af792c72a91b499cabc63",
+    "bytes": 1480878,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.4-teste/android/Lume-0.4-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
+    "version": "0.3",
+    "channel": "test",
+    "notes": "Busca externa e filtro de fontes oficiais.",
+    "sha256": "2c5e81f1de5648447803af47734df7541e547da2ca680857c284eb05829d7796",
+    "bytes": 1472497,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.3-teste/android/Lume-0.3-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
+    "version": "0.2",
+    "channel": "test",
+    "notes": "Pesquisa em várias bases e seleção de trechos no aparelho.",
+    "sha256": "0dfa8b24b001ae51fe4654b7f1d3ea97592bce12e0c9890da58d98b9d8b8d132",
+    "bytes": 1468401,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.2-teste/android/Lume-0.2-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
+    "version": "0.1",
+    "channel": "test",
+    "notes": "Primeiro protótipo Android com guias e referências.",
+    "sha256": "8c23076bfdaaaa8410b984c099a4f876a103c6cb0ffa81265c73bffd86a92ec2",
+    "bytes": 1460209,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.1-teste/android/Lume-0.1-teste.apk",
+    "date": "2026-12-27"
+  }
+]
