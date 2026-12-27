@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.7",
+    "channel": "test",
+    "notes": "Nova classificação de resultados, filtros por termos e domínio, sugestões e busca no Wikilivros e Wikcionário.",
+    "sha256": "5654a7b7ebef4bde07fe6bb7983bba66c087783fcb4b6cd836a6f749b16f0f66",
+    "bytes": 1497783,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7-teste/android/Lume-0.7-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
     "version": "0.6",
     "channel": "test",
     "notes": "Navegação integrada em navegadores compatíveis, categorias, sugestões locais, leitura de trechos e histórico opcional de links.",
