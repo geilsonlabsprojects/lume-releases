@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.6",
+    "channel": "test",
+    "notes": "Navegação integrada em navegadores compatíveis, categorias, sugestões locais, leitura de trechos e histórico opcional de links.",
+    "sha256": "59f604844d57a2e0454e8a065bc0f790f650666b18233a14b24985c75c0b091e",
+    "bytes": 1493622,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.6-teste/android/Lume-0.6-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
     "version": "0.5.1",
     "channel": "test",
     "notes": "Chat, Resumir e Explicar mostram “Em breve”. A IA ainda está desativada.",

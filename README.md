@@ -13,6 +13,7 @@ Estes APKs são testes com assinatura de desenvolvimento. Ainda não há versão
 
 ## Arquivo de testes
 
+- [Lume 0.6 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.6-teste/android/Lume-0.6-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.6-teste/android/Lume-0.6-teste.apk.sha256) — Navegação integrada em navegadores compatíveis, categorias, sugestões locais, leitura de trechos e histórico opcional de links.
 - [Lume 0.5.1 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5.1-teste/android/Lume-0.5.1-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5.1-teste/android/Lume-0.5.1-teste.apk.sha256) — Chat, Resumir e Explicar mostram “Em breve”. A IA ainda está desativada.
 - [Lume 0.5 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5-teste/android/Lume-0.5-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.5-teste/android/Lume-0.5-teste.apk.sha256) — Cálculos locais, atalhos de serviços e widget Android.
 - [Lume 0.4 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.4-teste/android/Lume-0.4-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.4-teste/android/Lume-0.4-teste.apk.sha256) — Busca mista, filtros de domínio e biblioteca de páginas.
