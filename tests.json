@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.7.1",
+    "channel": "test",
+    "notes": "Busca com OR, sugestões por assunto, comparação de fontes, Wikivoyage e Wikisource. Seleção de bases e filtros de citações revisados.",
+    "sha256": "3013694f1f58ddd16fbfeae2df0a07e884395018c2d1ced7a98d31e5e2e29538",
+    "bytes": 1501879,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.1-teste/android/Lume-0.7.1-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
     "version": "0.7",
     "channel": "test",
     "notes": "Nova classificação de resultados, filtros por termos e domínio, sugestões e busca no Wikilivros e Wikcionário.",
