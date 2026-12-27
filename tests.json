@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.7.3",
+    "channel": "test",
+    "notes": "Chat e Explicar com integração opcional à Hugging Face. Geração online desativada por falta de rota gratuita. Retorno automático à seleção local e detecção de alguns formatos de chave.",
+    "sha256": "437ae75c30199f13b3830d906485695f8132e02330c37aef94bc3a7e383afd4f",
+    "bytes": 1510201,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.3-teste/android/Lume-0.7.3-teste.apk",
+    "date": "2026-12-27"
+  },
+  {
     "version": "0.7.2",
     "channel": "test",
     "notes": "Assistente de pesquisa com Chat, Explicar e Resumir. Seleção local de trechos e links para as fontes. Sem geração livre de texto. Perguntas fora dos guias consultam bases online.",
