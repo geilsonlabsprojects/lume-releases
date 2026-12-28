@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.7.5",
+    "channel": "test",
+    "notes": "Fila curta para a IA, mensagens mais simples e histórico desligado por padrão quando você ainda não fez uma escolha. O chat continua com trechos das fontes se a IA estiver ocupada.",
+    "sha256": "e4b3dbf3cc90803e17c07e7b0941714ba96734efd9050e9ba4d38172643e1d58",
+    "bytes": 1510201,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.5-teste/android/Lume-0.7.5-teste.apk",
+    "date": "2026-12-28"
+  },
+  {
     "version": "0.7.4",
     "channel": "test",
     "notes": "Espera ampliada para a fila da IA opcional em Chat e Explicar. A disponibilidade depende de configuração e cota. Sem resposta, a seleção local continua funcionando.",
