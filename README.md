@@ -11,8 +11,11 @@ Estes APKs são testes com assinatura de desenvolvimento. Ainda não há versão
 3. Mantenha o Play Protect ativo e siga as confirmações do Android. Se houver divergência ou o sistema recusar a instalação, interrompa. Não apague o app para forçar uma instalação. Isso pode apagar os dados locais. A versão estável poderá ter assinatura diferente.
 4. Evite consultas sensíveis. A pesquisa online envia termos aos serviços consultados. Consulte a [privacidade](https://lume-web-bice.vercel.app/privacy).
 
+Para migrar da versão 0.8 ou anterior, baixe manualmente a 0.9. Depois, use Configurações → Verificar atualizações. O Android pede sua confirmação.
+
 ## Arquivo de testes
 
+- [Lume 0.9 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.9-teste/android/Lume-0.9-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.9-teste/android/Lume-0.9-teste.apk.sha256) — Galeria compacta com endereço e créditos ao tocar. Animações leves e verificação de atualizações no canal de teste. Assinatura de desenvolvimento.
 - [Lume 0.8 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.8-teste/android/Lume-0.8-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.8-teste/android/Lume-0.8-teste.apk.sha256) — Documentos, livros, mapas, pesquisa acadêmica e novas fontes de notícias. Resumo local por blocos para textos longos. Melhorias em PDFs e comparação de fontes.
 - [Lume 0.7.5 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.5-teste/android/Lume-0.7.5-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.5-teste/android/Lume-0.7.5-teste.apk.sha256) — Fila curta para a IA, mensagens mais simples e histórico desligado por padrão quando você ainda não fez uma escolha. O chat continua com trechos das fontes se a IA estiver ocupada.
 - [Lume 0.7.4 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.4-teste/android/Lume-0.7.4-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.7.4-teste/android/Lume-0.7.4-teste.apk.sha256) — Espera ampliada para a fila da IA opcional em Chat e Explicar. A disponibilidade depende de configuração e cota. Sem resposta, a seleção local continua funcionando.

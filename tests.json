@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.9",
+    "channel": "test",
+    "notes": "Galeria compacta com endereço e créditos ao tocar. Animações leves e verificação de atualizações no canal de teste. Assinatura de desenvolvimento.",
+    "sha256": "92a253768ec37069a9a7657914e09591876c649bb4506128bc73b98b416f787d",
+    "bytes": 1563644,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.9-teste/android/Lume-0.9-teste.apk",
+    "date": "2026-12-29"
+  },
+  {
     "version": "0.8",
     "channel": "test",
     "notes": "Documentos, livros, mapas, pesquisa acadêmica e novas fontes de notícias. Resumo local por blocos para textos longos. Melhorias em PDFs e comparação de fontes.",
