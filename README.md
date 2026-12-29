@@ -13,6 +13,14 @@ Estes APKs são testes com assinatura de desenvolvimento. Ainda não há versão
 
 Para migrar da versão 0.8 ou anterior, baixe manualmente a 0.9. Depois, use Configurações → Verificar atualizações. O Android pede sua confirmação.
 
+## Como conferir a versão
+
+Em Configurações, confira a versão e o canal de teste. Se houver uma atualização, leia as notas antes de baixar. Volte a Verificar atualizações, escolha Verificar APK e selecione o arquivo baixado. Só prossiga se a verificação for bem-sucedida. A instalação exige sua confirmação.
+
+[Lista de SHA-256 de todos os APKs](SHA256SUMS) · [Versão atual do canal de teste](test-manifest.json) · [Histórico em JSON](tests.json)
+
+O SHA-256 permite detectar alteração do arquivo. Confira também a assinatura do aplicativo. Se o serviço estiver fora do ar, a pesquisa continua disponível.
+
 ## Arquivo de testes
 
 - [Lume 0.9 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.9-teste/android/Lume-0.9-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.9-teste/android/Lume-0.9-teste.apk.sha256) — Galeria compacta com endereço e créditos ao tocar. Animações leves e verificação de atualizações no canal de teste. Assinatura de desenvolvimento.
