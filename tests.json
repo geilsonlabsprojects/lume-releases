@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.8",
+    "channel": "test",
+    "notes": "Documentos, livros, mapas, pesquisa acadêmica e novas fontes de notícias. Resumo local por blocos para textos longos. Melhorias em PDFs e comparação de fontes.",
+    "sha256": "c955a27f1f2168055573a1f8fdd7a6822e6638d21d0648b87b9bfeeaf63f39c3",
+    "bytes": 1510201,
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.8-teste/android/Lume-0.8-teste.apk",
+    "date": "2026-12-29"
+  },
+  {
     "version": "0.7.5",
     "channel": "test",
     "notes": "Fila curta para a IA, mensagens mais simples e histórico desligado por padrão quando você ainda não fez uma escolha. O chat continua com trechos das fontes se a IA estiver ocupada.",
