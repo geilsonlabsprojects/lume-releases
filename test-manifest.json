@@ -1,11 +1,11 @@
 {
   "package": "br.lume.pesquisa",
-  "code": 20,
+  "code": 21,
   "minSdk": 26,
-  "version": "0.10.3",
+  "version": "0.10.4",
   "channel": "test",
-  "notes": "Pesquisa com notebook em cartões com trechos e links. Login opcional pelo navegador por até 30 dias para novas conexões por QR. Assinatura de desenvolvimento.",
-  "sha256": "b376dd833b8cb560fe04cfd7d3b332fbdae75506ad770bc8bfe29e934aaee7b9",
+  "notes": "Busca por perguntas em português, prioridade para trechos relevantes e comparação de números com atenção ao período. Assinatura de desenvolvimento.",
+  "sha256": "853570eade76ea6b0ad1e121717b7abe090cf3f800f74acd7e9449d4d32ff4b1",
   "bytes": 5193950,
   "date": "2027-01-01"
 }
