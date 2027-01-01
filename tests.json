@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.10.2",
+    "channel": "test",
+    "notes": "Leitor QR nativo ao vivo para pesquisa com fontes. Gere o QR em Minha conta no notebook. A confirmação do Google abre no navegador. Nova aba Ajustes e configurações na versão leve. A câmera é opcional. Assinatura de desenvolvimento.",
+    "sha256": "e95713fbd5a260d595526d7c0507d4b2eb89d7ec96096ff4b7476516805e880e",
+    "bytes": 5185758,
+    "date": "2027-01-01",
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10.2-teste/android/Lume-0.10.2-teste.apk"
+  },
+  {
     "version": "0.10.1",
     "channel": "test",
     "notes": "Atalhos para conectar o notebook na tela inicial e em Configurações. Ajustes de movimento, transparência e leitura. A conexão abre no navegador e é experimental (18+). Assinatura de desenvolvimento.",

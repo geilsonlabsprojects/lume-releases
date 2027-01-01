@@ -23,6 +23,7 @@ O SHA-256 permite detectar alteração do arquivo. Confira também a assinatura 
 
 ## Arquivo de testes
 
+- [Lume 0.10.2 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10.2-teste/android/Lume-0.10.2-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10.2-teste/android/Lume-0.10.2-teste.apk.sha256) — Leitor QR nativo ao vivo para pesquisa com fontes. Gere o QR em Minha conta no notebook. A confirmação do Google abre no navegador. Nova aba Ajustes e configurações na versão leve. A câmera é opcional. Assinatura de desenvolvimento.
 - [Lume 0.10.1 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10.1-teste/android/Lume-0.10.1-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10.1-teste/android/Lume-0.10.1-teste.apk.sha256) — Atalhos para conectar o notebook na tela inicial e em Configurações. Ajustes de movimento, transparência e leitura. A conexão abre no navegador e é experimental (18+). Assinatura de desenvolvimento.
 - [Lume 0.10 · APK](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10-teste/android/Lume-0.10-teste.apk) · [SHA-256](https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10-teste/android/Lume-0.10-teste.apk.sha256) — Verificação diária opcional de atualizações, vídeos e acesso ao chat pelo navegador. O pareamento com notebook é experimental e depende da rede e de WebGPU. Assinatura de desenvolvimento.
 

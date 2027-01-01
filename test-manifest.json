@@ -1,11 +1,11 @@
 {
   "package": "br.lume.pesquisa",
-  "code": 18,
+  "code": 19,
   "minSdk": 26,
-  "version": "0.10.1",
+  "version": "0.10.2",
   "channel": "test",
-  "notes": "Atalhos para conectar o notebook na tela inicial e em Configurações. Ajustes de movimento, transparência e leitura. A conexão abre no navegador e é experimental (18+). Assinatura de desenvolvimento.",
-  "sha256": "ce4316d872b742eb38513feb3d9d7c81e9e6add80a7277328cc3b17e5c14d4c4",
-  "bytes": 4624536,
+  "notes": "Leitor QR nativo ao vivo para pesquisa com fontes. Gere o QR em Minha conta no notebook. A confirmação do Google abre no navegador. Nova aba Ajustes e configurações na versão leve. A câmera é opcional. Assinatura de desenvolvimento.",
+  "sha256": "e95713fbd5a260d595526d7c0507d4b2eb89d7ec96096ff4b7476516805e880e",
+  "bytes": 5185758,
   "date": "2027-01-01"
 }
