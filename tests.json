@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.10",
+    "channel": "test",
+    "notes": "Verificação diária opcional de atualizações, vídeos e acesso ao chat pelo navegador. O pareamento com notebook é experimental e depende da rede e de WebGPU. Assinatura de desenvolvimento.",
+    "sha256": "3dce2be5795cf38fd1f2360ab6def60400d916a375ae311859103fcfed8285d0",
+    "bytes": 4624536,
+    "date": "2027-01-01",
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10-teste/android/Lume-0.10-teste.apk"
+  },
+  {
     "version": "0.9",
     "channel": "test",
     "notes": "Galeria compacta com endereço e créditos ao tocar. Animações leves e verificação de atualizações no canal de teste. Assinatura de desenvolvimento.",

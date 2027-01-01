@@ -1,11 +1,11 @@
 {
   "package": "br.lume.pesquisa",
-  "code": 15,
+  "code": 17,
   "minSdk": 26,
-  "version": "0.9",
+  "version": "0.10",
   "channel": "test",
-  "notes": "Galeria compacta com endereço e créditos ao tocar. Animações leves e verificação de atualizações no canal de teste. Assinatura de desenvolvimento.",
-  "sha256": "92a253768ec37069a9a7657914e09591876c649bb4506128bc73b98b416f787d",
-  "bytes": 1563644,
-  "date": "2026-12-29"
+  "notes": "Verificação diária opcional de atualizações, vídeos e acesso ao chat pelo navegador. O pareamento com notebook é experimental e depende da rede e de WebGPU. Assinatura de desenvolvimento.",
+  "sha256": "3dce2be5795cf38fd1f2360ab6def60400d916a375ae311859103fcfed8285d0",
+  "bytes": 4624536,
+  "date": "2027-01-01"
 }
