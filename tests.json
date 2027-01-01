@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.10.3",
+    "channel": "test",
+    "notes": "Pesquisa com notebook em cartões com trechos e links. Login opcional pelo navegador por até 30 dias para novas conexões por QR. Assinatura de desenvolvimento.",
+    "sha256": "b376dd833b8cb560fe04cfd7d3b332fbdae75506ad770bc8bfe29e934aaee7b9",
+    "bytes": 5193950,
+    "date": "2027-01-01",
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10.3-teste/android/Lume-0.10.3-teste.apk"
+  },
+  {
     "version": "0.10.2",
     "channel": "test",
     "notes": "Leitor QR nativo ao vivo para pesquisa com fontes. Gere o QR em Minha conta no notebook. A confirmação do Google abre no navegador. Nova aba Ajustes e configurações na versão leve. A câmera é opcional. Assinatura de desenvolvimento.",
