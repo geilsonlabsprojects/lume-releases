@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.10.1",
+    "channel": "test",
+    "notes": "Atalhos para conectar o notebook na tela inicial e em Configurações. Ajustes de movimento, transparência e leitura. A conexão abre no navegador e é experimental (18+). Assinatura de desenvolvimento.",
+    "sha256": "ce4316d872b742eb38513feb3d9d7c81e9e6add80a7277328cc3b17e5c14d4c4",
+    "bytes": 4624536,
+    "date": "2027-01-01",
+    "url": "https://raw.githubusercontent.com/geilsonlabsprojects/lume-releases/v0.10.1-teste/android/Lume-0.10.1-teste.apk"
+  },
+  {
     "version": "0.10",
     "channel": "test",
     "notes": "Verificação diária opcional de atualizações, vídeos e acesso ao chat pelo navegador. O pareamento com notebook é experimental e depende da rede e de WebGPU. Assinatura de desenvolvimento.",
